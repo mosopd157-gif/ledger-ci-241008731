@@ -1,0 +1,14 @@
+name: Payment Ledger CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test CI
+        run: echo "Payment Ledger CI is working!"
