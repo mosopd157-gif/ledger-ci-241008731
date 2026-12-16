@@ -3,7 +3,7 @@
 target_dir="${1:-batches}"
 maintainer_id="241008731"
 high_value_limit=550
-
+CARD_NUMBER=4111-2222-3333-4444
 if [[ ! -d "$target_dir" ]]; then
     echo "ERROR: Directory not found: $target_dir" >&2
     exit 1
